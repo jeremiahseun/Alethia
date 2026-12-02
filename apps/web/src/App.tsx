@@ -1,17 +1,15 @@
 import { useEffect } from "react";
 import { BrowserRouter, Navigate, Route, Routes, useNavigate } from "react-router";
+import { AdminPage } from "./features/admin/AdminPage";
+import { AgencyPage } from "./features/agency/AgencyPage";
 import { InviteAcceptPage } from "./features/auth/InviteAcceptPage";
 import { MfaSetupPage } from "./features/auth/MfaSetupPage";
 import { PasswordResetPage } from "./features/auth/PasswordResetPage";
 import { SignInPage } from "./features/auth/SignInPage";
-import {
-  AdminPortalPlaceholder,
-  AgencyPortalPlaceholder,
-  ClinicalCasePlaceholder,
-  ClinicalQueuePlaceholder,
-  OfficerStationPlaceholder,
-  ProctorPortalPlaceholder,
-} from "./features/portals/PortalPlaceholders";
+import { ClinicalCasePage } from "./features/clinical/ClinicalCasePage";
+import { ClinicalQueuePage } from "./features/clinical/ClinicalQueuePage";
+import { ProctorPage } from "./features/proctor/ProctorPage";
+import { StationPage } from "./features/station/StationPage";
 import { VerifyPage } from "./features/verify/VerifyPage";
 import { registerAuthRedirectHandler } from "./services/http";
 import { initGlobalErrorHandlers, observability } from "./services/observability";
@@ -47,12 +45,12 @@ export function App(): React.JSX.Element {
         <Route path="/reset-password" element={<PasswordResetPage />} />
         <Route path="/auth/reset" element={<PasswordResetPage />} />
         <Route path="/verify" element={<VerifyPage />} />
-        <Route path="/agency" element={<AgencyPortalPlaceholder />} />
-        <Route path="/proctor" element={<ProctorPortalPlaceholder />} />
-        <Route path="/officer-station" element={<OfficerStationPlaceholder />} />
-        <Route path="/clinical" element={<ClinicalQueuePlaceholder />} />
-        <Route path="/clinical/cases/:id" element={<ClinicalCasePlaceholder />} />
-        <Route path="/admin" element={<AdminPortalPlaceholder />} />
+        <Route path="/agency" element={<AgencyPage />} />
+        <Route path="/proctor" element={<ProctorPage />} />
+        <Route path="/officer-station" element={<StationPage />} />
+        <Route path="/clinical" element={<ClinicalQueuePage />} />
+        <Route path="/clinical/cases/:id" element={<ClinicalCasePage />} />
+        <Route path="/admin" element={<AdminPage />} />
         <Route path="*" element={<Navigate to="/auth" replace />} />
       </Routes>
     </BrowserRouter>
