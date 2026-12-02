@@ -7,7 +7,6 @@ import {
   VOICE_PROMPTS,
   addDays,
 } from "@alethia/shared";
-import * as OTPAuth from "otpauth";
 import { getPlatformProxy } from "wrangler";
 import type { Bindings } from "../env";
 import { AuditRepository } from "../repositories/audit.repository";
@@ -258,7 +257,7 @@ async function seed(): Promise<void> {
 
     // Deterministic dev TOTP secrets for MFA-enabled roles
     const mfaSecrets = {
-      admin: new OTPAuth.Secret({ size: 20 }).base32,
+      admin: "LNSIJXGE7D4ALT4XWRTNW2TPT3QMRGEV",
       psychiatrist: "JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP",
       psychologist: "KRSXG5CTMVRXEZLUKRSXG5CTMVRXEZLU",
     };

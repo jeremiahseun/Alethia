@@ -15,6 +15,7 @@
     "typecheck": "bun run --filter @alethia/shared typecheck && bun run --filter @alethia/api typecheck && bun run --filter @alethia/web typecheck",
     "lint": "eslint .",
     "test": "bun test packages/shared apps/api/tests",
+    "test:e2e": "bun run --filter @alethia/web test:e2e",
     "build": "bun run --filter @alethia/web build"
   },
   "devDependencies": {
