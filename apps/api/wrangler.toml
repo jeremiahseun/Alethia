@@ -1,0 +1,53 @@
+name = "alethia-api"
+main = "src/index.ts"
+compatibility_date = "2025-02-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ENVIRONMENT = "development"
+ALLOWED_ORIGINS = "http://localhost:5173,http://127.0.0.1:5173"
+PUBLIC_APP_URL = "http://localhost:5173"
+OBS_ERROR_DRIVER = "self"
+OBS_ANALYTICS_DRIVER = "self"
+ALLOW_PSYCHOLOGIST_FINAL_FIT = "false"
+STRICT_CLINICIAN_ASSIGNMENT = "false"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "alethia-db-dev"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "STORAGE"
+bucket_name = "alethia-media-dev"
+
+[[kv_namespaces]]
+binding = "HEARTBEATS"
+id = "00000000000000000000000000000000"
+
+[[durable_objects.bindings]]
+name = "RATE_LIMITER"
+class_name = "RateLimiterDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RateLimiterDO"]
+
+[triggers]
+crons = ["0 2 * * *"]
+
+[env.production]
+name = "alethia-api-prod"
+route = { pattern = "app.alethia.ng/api/*", zone_name = "alethia.ng" }
+
+[env.production.vars]
+ENVIRONMENT = "production"
+ALLOWED_ORIGINS = "https://app.alethia.ng"
+PUBLIC_APP_URL = "https://app.alethia.ng"
+OBS_ERROR_DRIVER = "self"
+OBS_ANALYTICS_DRIVER = "self"
+ALLOW_PSYCHOLOGIST_FINAL_FIT = "false"
+STRICT_CLINICIAN_ASSIGNMENT = "false"
+# Production D1 database_id, R2 bucket_name, KV id, and Durable Object bindings
+# are configured per Cloudflare account prior to `wrangler deploy --env production`.

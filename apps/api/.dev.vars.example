@@ -1,0 +1,6 @@
+# Cloudflare Worker Local Development Secrets (.dev.vars)
+# Copy to apps/api/.dev.vars for local wrangler dev; NEVER commit .dev.vars.
+MFA_ENCRYPTION_KEY=0000000000000000000000000000000000000000000000000000000000000000
+IP_HASH_PEPPER=dev-local-pepper-change-in-production-min-32-chars
+CERT_SIGNING_PRIVATE_KEY=
+EMAIL_API_KEY=
