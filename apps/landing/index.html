@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alethia — Fitness-for-duty certification</title>
+    <meta
+      name="description"
+      content="Recurring psychological fitness-for-duty certification for Nigerian armed services at invigilated CBT centres, signed by licensed clinicians."
+    />
+    <link rel="icon" type="image/png" href="./assets/ALETHIA.png" />
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <script src="./scripts/nav.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link">
+          <img
+            src="./assets/ALETHIA.png"
+            alt=""
+            width="34"
+            height="34"
+            class="brand-logo"
+          />
+          <span class="brand-text">
+            <span class="brand-name">ALETHIA</span>
+            <span class="brand-sub">by Chorus Technology Limited</span>
+          </span>
+        </a>
+
+        <button
+          id="nav-toggle"
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-panel"
+        >
+          Menu
+        </button>
+
+        <div id="nav-panel" class="nav-panel">
+          <nav aria-label="Main" class="main-nav">
+            <a href="#how">How it works</a>
+            <a href="#privacy">Who sees what</a>
+            <a href="#faq">Questions</a>
+            <a href="http://localhost:5173/verify">Verify a certificate</a>
+          </nav>
+          <div class="header-actions">
+            <a href="http://localhost:5173/auth" class="btn btn-secondary">Sign in</a>
+            <a href="#pilot" class="btn btn-primary">Request a pilot</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="top" class="container hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Recurring fitness-for-duty certification · Nigeria</p>
+          <h1 class="hero-title">Certify the mind<br />behind the trigger.</h1>
+          <p class="hero-lead">
+            Armed officers sit a short, invigilated assessment at an accredited CBT
+            centre every year. A licensed psychiatrist or psychologist signs every
+            result. Agencies get a clear status and a verifiable certificate — never
+            the officer's answers.
+          </p>
+          <div class="hero-actions">
+            <a href="#pilot" class="btn btn-lg btn-primary">Request an agency pilot</a>
+            <a href="http://localhost:5173/verify" class="btn btn-lg btn-secondary">
+              Verify a certificate
+            </a>
+          </div>
+        </div>
+
+        <dl class="summary-grid">
+          <div class="summary-cell">
+            <dt>Taken at</dt>
+            <dd>Invigilated CBT centres</dd>
+          </div>
+          <div class="summary-cell">
+            <dt>Signed by</dt>
+            <dd>A licensed clinician</dd>
+          </div>
+          <div class="summary-cell">
+            <dt>Renewed</dt>
+            <dd>Every 12 months</dd>
+          </div>
+          <div class="summary-cell">
+            <dt>Data law</dt>
+            <dd>NDPA 2023</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="band-surface">
+        <div class="container problem-band">
+          <h2 class="section-heading-sm problem-title">
+            Most officers are screened once, at recruitment. Then never again.
+          </h2>
+          <div class="problem-grid">
+            <div>
+              <p class="item-title">Years go unchecked</p>
+              <p class="item-body">
+                Trauma, stress and burnout build up quietly long after the entry
+                screening.
+              </p>
+            </div>
+            <div>
+              <p class="item-title">No record to stand on</p>
+              <p class="item-body">
+                When an incident happens, there is no dated chain showing an officer
+                was fit to carry.
+              </p>
+            </div>
+            <div>
+              <p class="item-title">Help comes too late</p>
+              <p class="item-body">
+                Without a routine check-in, officers who need support are only noticed
+                after a crisis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="container section-pad">
+        <h2 class="section-heading how-heading">How it works</h2>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <p class="step-kicker">01 · Agency</p>
+            <p class="step-title">Book a slot</p>
+            <p class="item-body">
+              Pick the officer, the centre and a time. Renewals are reminded 30 days
+              ahead.
+            </p>
+          </li>
+          <li class="step-card">
+            <p class="step-kicker">02 · Invigilator</p>
+            <p class="step-title">Check in at the hall</p>
+            <p class="item-body">
+              The invigilator confirms the officer in person and hands over a one-time
+              PIN.
+            </p>
+          </li>
+          <li class="step-card">
+            <p class="step-kicker">03 · Officer</p>
+            <p class="step-title">Answer and speak</p>
+            <p class="item-body">
+              20 short questions and 3 spoken answers, in the officer's language. About
+              10 minutes, no timer.
+            </p>
+          </li>
+          <li class="step-card">
+            <p class="step-kicker">04 · Clinician</p>
+            <p class="step-title">Review and sign</p>
+            <p class="item-body">
+              A licensed psychiatrist or psychologist decides. Software only sorts the
+              queue.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="privacy" class="band-dark">
+        <div class="container section-pad privacy-inner">
+          <div class="privacy-copy">
+            <h2 class="section-heading">Who sees what</h2>
+            <p>
+              Officers answer honestly when they know their commander can't read their
+              answers. So the wall is built in, not promised.
+            </p>
+            <p>
+              A result that isn't fit opens a confidential clinical referral. It is
+              never an automatic disciplinary action.
+            </p>
+          </div>
+          <div class="privacy-table-wrap">
+            <table class="privacy-table">
+              <thead>
+                <tr>
+                  <th scope="col"><span class="sr-only">Record type</span></th>
+                  <th scope="col">Agency</th>
+                  <th scope="col">Clinician</th>
+                  <th scope="col">Public check</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Booking status</th>
+                  <td>Yes</td>
+                  <td>Yes</td>
+                  <td class="cell-muted">No</td>
+                </tr>
+                <tr>
+                  <th scope="row">Outcome and certificate</th>
+                  <td>Yes</td>
+                  <td>Yes</td>
+                  <td>Valid or not</td>
+                </tr>
+                <tr>
+                  <th scope="row">Answers and voice recordings</th>
+                  <td class="cell-muted">Never</td>
+                  <td>Yes</td>
+                  <td class="cell-muted">Never</td>
+                </tr>
+                <tr>
+                  <th scope="row">Check-in photo and notes</th>
+                  <td class="cell-muted">Never</td>
+                  <td>Yes</td>
+                  <td class="cell-muted">Never</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section-pad services-inner">
+        <h2 class="section-heading-sm services-heading">
+          Built for Nigerian armed services
+        </h2>
+        <div class="services-content">
+          <ul class="services-list">
+            <li>Nigeria Police Force</li>
+            <li>Nigeria Security and Civil Defence Corps</li>
+            <li>Department of State Services</li>
+            <li>Licensed private security (ALPSPN)</li>
+            <li>Clinical governance boards</li>
+            <li>English, Pidgin, Yorùbá, Hausa, Igbo</li>
+          </ul>
+          <p class="services-note">
+            Alethia is independent. Listing a service describes who the platform is
+            built for, not an endorsement.
+          </p>
+        </div>
+      </section>
+
+      <section id="faq" class="band-surface">
+        <div class="container-narrow section-pad">
+          <h2 class="section-heading faq-heading">Questions</h2>
+          <details class="faq-item">
+            <summary>Can a commander read an officer's answers?</summary>
+            <p class="faq-answer">
+              No. Agencies see booking status, the outcome and the certificate.
+              Answers, recordings, photos and notes stay with the reviewing clinician.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens if an officer isn't cleared?</summary>
+            <p class="faq-answer">
+              The clinician opens a confidential referral for follow-up care. The
+              agency is told the officer is not cleared to carry until a further
+              review.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Why a CBT centre and not a phone?</summary>
+            <p class="faq-answer">
+              An invigilator confirms who is sitting the test, and nobody can coach or
+              watch the officer. Hall PCs are registered and locked to the assessment.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>How is personal data protected?</summary>
+            <p class="faq-answer">
+              Health data is handled as sensitive personal data under the NDPA 2023,
+              with every access written to a tamper-evident audit log.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section id="pilot" class="container section-pad pilot-inner">
+        <h2 class="section-heading pilot-title">
+          Run a controlled pilot with one command or company.
+        </h2>
+        <a href="mailto:pilot@alethia.ng" class="btn btn-lg btn-primary">
+          Talk to us about a pilot
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="footer-brand">
+            <img
+              src="./assets/ALETHIA.png"
+              alt=""
+              width="28"
+              height="28"
+              class="brand-logo"
+            />
+            <p class="footer-title">ALETHIA · by Chorus Technology Limited, Lagos</p>
+          </div>
+          <p class="footer-disclaimer">
+            A fitness-for-duty certification platform, not an emergency psychiatric
+            service. In a crisis, contact the nearest hospital.
+          </p>
+        </div>
+        <nav aria-label="Footer" class="footer-nav">
+          <a href="http://localhost:5173/auth">Staff sign in</a>
+          <a href="http://localhost:5173/verify">Verify</a>
+          <a href="#privacy">Privacy (NDPA)</a>
+          <a href="mailto:support@alethia.ng">Support</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
