@@ -1,52 +1,38 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
+# Dependencies & package managers
+node_modules/
+.pnp
 .pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+bun.lockb
 
-# testing
-/coverage
+# Build & runtime outputs
+dist/
+build/
+out/
+.next/
+.wrangler/
+*.tsbuildinfo
 
-# next.js
-/.next/
-/out/
+# Environment & local secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
 
-# production
-/build
+# Testing & QA artifacts
+coverage/
+playwright-report/
+test-results/
 
-# misc
+# OS & editor
 .DS_Store
 *.pem
-
-# debug
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
+pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
-
-# vercel
-.vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-
-/src/generated/prisma
-
-# real setup data (staff emails) and production env files
+# Legacy local data
 setup-data/
 backups/
-
-# local demo data
-/data/db.json
-/data/db.json.tmp
-/data/uploads/
+data/

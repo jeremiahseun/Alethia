@@ -1,0 +1,9 @@
+{
+  "name": "@alethia/landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bunx serve -l 4173 .",
+    "build": "echo 'Static landing ready'"
+  }
+}

@@ -1,32 +1,27 @@
 {
-  "name": "alethia",
-  "version": "0.1.0",
+  "name": "alethia-monorepo",
+  "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint",
-    "reset-data": "tsx scripts/reset-data.ts",
-    "build-seed": "tsx scripts/build-seed.ts",
-    "test:limits": "node scripts/test-limits.mjs"
-  },
-  "dependencies": {
-    "@sentry/nextjs": "11.21.0",
-    "next": "16.2.10",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "tailwindcss-animate": "^1.0.7"
+    "dev:api": "bun run --filter @alethia/api dev",
+    "dev:web": "bun run --filter @alethia/web dev",
+    "dev:landing": "bun run --filter @alethia/landing dev",
+    "db:migrate:local": "bun run --filter @alethia/api db:migrate:local",
+    "db:seed:dev": "bun run --filter @alethia/api db:seed:dev",
+    "typecheck": "bun run --filter @alethia/shared typecheck && bun run --filter @alethia/api typecheck && bun run --filter @alethia/web typecheck",
+    "lint": "eslint .",
+    "test": "bun test packages/shared apps/api/tests",
+    "build": "bun run --filter @alethia/web build"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.2.10",
-    "tailwindcss": "^4",
-    "tsx": "4.23.15",
-    "typescript": "^5"
+    "@eslint/js": "10.0.1",
+    "@types/bun": "1.4.5",
+    "eslint": "10.16.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
   }
 }
